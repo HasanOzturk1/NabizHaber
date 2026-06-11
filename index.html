@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Akordiyon sanatçısı Berkay Şengül ile Bolu’da başlayan, köklerinden beslenen ve bugün besteleriyle dünyaya uzanan sıra dışı müzik yolculuğunu, Çerkes kültüründe dil ve kimliğin önemini konuştuk."
+    />
+    <title>Nabız Haber</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="topbar">
+        <div class="topbar-inner">
+          <span id="todayText"></span>
+          <span class="topbar-divider"></span>
+          <span>Bolu gündemi</span>
+        </div>
+      </div>
+      <div class="header-inner">
+        <a class="brand" href="#" aria-label="Nabız Haber ana sayfa">
+          <span class="brand-mark">N</span>
+          <span class="brand-text">Nabız Haber</span>
+        </a>
+        <div class="header-meta">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>Canlı akış</span>
+        </div>
+      </div>
+      <nav class="mast-nav" aria-label="Ana haber başlıkları">
+        <a href="#newsGrid">Bolu</a>
+        <a href="#newsGrid">İlçeler</a>
+        <a href="#newsGrid">Turizm</a>
+        <a href="#newsGrid">Spor</a>
+        <a href="#newsGrid">Kültür</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="toolbar" aria-label="Haber araçları">
+        <div class="toolbar-inner">
+          <label class="search-box">
+            <span>Ara</span>
+            <input id="searchInput" type="search" placeholder="Başlık, şehir, etiket..." autocomplete="off" />
+          </label>
+
+          <label class="select-box">
+            <span>Sırala</span>
+            <select id="sortSelect">
+              <option value="latest">En yeni</option>
+              <option value="popular">En çok okunan</option>
+              <option value="short">Kısa okuma</option>
+            </select>
+          </label>
+        </div>
+        <nav id="categoryStrip" class="category-strip" aria-label="Kategoriler"></nav>
+      </section>
+
+      <section class="headline-layout">
+        <article id="featuredArticle" class="featured"></article>
+        <aside class="ticker" aria-label="Son haberler">
+          <div class="section-heading">
+            <p>Son dakika</p>
+            <h2>Akış</h2>
+          </div>
+          <div id="latestList" class="latest-list"></div>
+        </aside>
+      </section>
+
+      <section class="news-section">
+        <div class="section-heading">
+          <p>Güncel haberler</p>
+          <h2 id="resultTitle">Tüm haberler</h2>
+        </div>
+        <div id="newsGrid" class="news-grid"></div>
+        <p id="emptyState" class="empty-state" hidden>Bu aramada haber bulunamadı.</p>
+      </section>
+    </main>
+
+    <dialog id="articleDialog" class="article-dialog">
+      <button class="dialog-close" type="button" aria-label="Kapat">×</button>
+      <article id="dialogContent"></article>
+    </dialog>
+
+    <script src="proje.js" charset="UTF-8"></script>
+  </body>
+</html>
